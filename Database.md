@@ -7,7 +7,7 @@
 - duration: Number
 - link: String
 #### Tags
--name: String
+- name: String
 #### Tag-Video
--videoId: Number
--tagName: String
+- videoId: Number
+- tagName: String
