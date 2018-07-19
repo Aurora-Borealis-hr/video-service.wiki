@@ -1,0 +1,1 @@
+![architecture diagram](https://s3-us-west-1.amazonaws.com/bucket13245/Video+service+diagram.png)
